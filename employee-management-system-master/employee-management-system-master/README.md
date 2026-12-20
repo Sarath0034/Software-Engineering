@@ -332,32 +332,6 @@ docker-compose up --build
 docker run -d -p 6379:6379 redis
 ```
 
----
-
-# Screenshots
-
-## Login Page
-
-(Add Screenshot Here)
-
-## Dashboard
-
-(Add Screenshot Here)
-
-## Employee List
-
-(Add Screenshot Here)
-
-## Swagger UI
-
-(Add Screenshot Here)
-
-## Eureka Dashboard
-
-(Add Screenshot Here)
-
----
-
 # Future Enhancements
 
 * Kafka Integration
