@@ -239,9 +239,9 @@ http://localhost:4200
 # Setup Instructions
 
 ## Clone Repository
-
-```bash
-git clone https://github.com/deepikapaturde/employee-management-system.git
+ 
+ https://github.com/Sarath0034/Software-Engineering/tree/main/employee-management-system-master
+ 
 ```
 
 ---
