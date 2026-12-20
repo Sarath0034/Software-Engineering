@@ -240,7 +240,7 @@ http://localhost:4200
 
 ## Clone Repository
  
- https://github.com/Sarath0034/Software-Engineering/tree/main/employee-management-system-master
+ [https://github.com/Sarath0034/Software-Engineering/tree/main/employee-management-system-master]
  
 ```
 
@@ -349,15 +349,15 @@ docker run -d -p 6379:6379 redis
 
 Repository Link:
 
-https://github.com/deepikapaturde/employee-management-system
+[https://github.com/Sarath0034/Software-Engineering/tree/main/employee-management-system-master/employee-management-system-master]
 
 ---
 
 # Author
 
-Deepika Paturde
+Sarath
 
-Senior Software Engineer | Java Full Stack Developer
+
 
 ---
 
