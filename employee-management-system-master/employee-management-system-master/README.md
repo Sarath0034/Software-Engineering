@@ -204,11 +204,7 @@ docker-compose up --build
 
 ---
 
-## Repository
 
-[View Source Code on GitHub](https://github.com/Sarath0034/Software-Engineering/tree/main/employee-management-system-master/employee-management-system-master)
-
----
 
 ## Author
 
